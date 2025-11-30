@@ -1,0 +1,60 @@
+
+.background{
+  background-image: url(./new1.jpg); background-attachment: fixed; background-position: center center;  background-size: cover;
+  height: 350px; border-radius: 20px;
+}
+.background h1{
+  text-align: center; font-family: Arial, Helvetica, sans-serif;padding: 120px; font-size: 72px; color: brown;
+}
+
+
+.allbox{
+ display: flex;
+ margin: 100px 100px 30px 30px;
+}
+.box1{
+    width: 100px;
+    height: 100px;
+    background: blue;
+    border: 2px solid black;
+    margin: 30px;
+
+}
+.box2{
+      width: 100px;
+    height: 100px;
+    background: #00ff00;
+    border: 2px solid black;
+     margin: 30px;
+}
+.box3{
+      width: 100px;
+    height: 100px;
+    background: #f0f;
+    border: 2px solid black;
+     margin: 30px;
+}.box4{
+      width: 100px;
+    height: 100px;
+    background: rgb(0, 255, 132);
+    border: 2px solid black;
+     margin: 30px;
+}.box5{
+      width: 100px;
+    height: 100px;
+    background: hsl(200, 60%, 50%);
+    border: 2px solid black;
+     margin: 30px;}
+  .card{
+  background: linear-gradient(to right, red, blue);
+    border: 2px solid rgba(255, 255, 0); width: 430px; border-radius: 30px; display: block; margin: 0 auto; box-shadow:0 0 20px rgba(0,0,0,0.6);
+}
+.bold{
+    font-family: Arial, Helvetica, sans-serif; padding: 20px; margin-top: 10px; margin-bottom: 10px; 
+}.small{
+     font-family: Arial, Helvetica, sans-serif; padding: 20px; color: darkgray; margin-top: 10px; margin-bottom: 10px; 
+}
+
+.button{
+    font-family: Arial, Helvetica, sans-serif;  background: radial-gradient(circle, red, yellow, green);; border-radius: 20px; width: 110px; height: 30px; margin-left: 20px; margin-bottom: 20px;
+}
